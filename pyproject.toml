@@ -1,0 +1,36 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "python-rag-eval-lab"
+version = "0.1.0"
+description = "Offline-reproducible hybrid RAG + Rerank + Golden Set Eval and LangGraph HITL benchmark lab."
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "numpy>=1.26.0",
+    "pydantic>=2.7.0",
+    "pyyaml>=6.0",
+    "rank-bm25>=0.2.2",
+    "scikit-learn>=1.4.0",
+    "langgraph>=1.0.0",
+    "langgraph-checkpoint-sqlite>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+    "pytest>=8.0.0",
+]
+
+[project.scripts]
+rag-eval-bench = "rag_lab.run_benchmark:main"
+langgraph-hitl-demo = "langgraph_compare.run_demo:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+pythonpath = ["src"]
+testpaths = ["tests"]
+addopts = "-v"
