@@ -1,6 +1,6 @@
 # LangGraph vs Dify vs 自研轻量 Harness 工程架构对比报告
 
-> 本报告结合本仓 [src/langgraph_compare/](file:///Users/albert/SI-Workspaces/work/ops/python-rag-eval-lab/src/langgraph_compare/) 的真实对比实现（`langgraph==1.2.25` + `langgraph-checkpoint-sqlite==3.1.3` vs 零框架确定性 Harness）及实测数据，客观分析三类 AI Agent 编排底座在高合规商业系统中的真实工程取舍。
+> 本报告结合本仓 [src/langgraph_compare/](../src/langgraph_compare/) 的真实对比实现（`langgraph==1.2.25` + `langgraph-checkpoint-sqlite==3.1.3` vs 零框架确定性 Harness）及实测数据，客观分析三类 AI Agent 编排底座在高合规商业系统中的真实工程取舍。
 
 ## 1. 本地实测对比数据（`python -m langgraph_compare.run_demo`）
 
